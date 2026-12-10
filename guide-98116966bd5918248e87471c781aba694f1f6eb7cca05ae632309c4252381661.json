@@ -297,6 +297,16 @@
             "Dossier Yde",
             "Het eerste dossier"
           ]
+        },
+        {
+          "items": [
+            "Een onderbouwde verklaring voor de oefenvondst bij de rivier."
+          ],
+          "lesson": "Les 2: De wereld van Yde",
+          "project": "Escape Room Yde",
+          "titles": [
+            "Aan de andere kant van de grens"
+          ]
         }
       ]
     },
